@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (raw data not versioned — use DVC or LFS for large files)
+data/*.csv
+data/*.xlsx
+!data/.gitkeep
+
+# Outputs
+outputs/
+*.png
+*.jpg
+
+# Poetry
+poetry.lock
+
+# Coverage
+.coverage
+htmlcov/
